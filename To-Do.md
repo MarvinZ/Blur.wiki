@@ -7,7 +7,6 @@
 * notifications
 * messages
 * profile picture
-* name on page header, Welcome..
 * dashboard components with real data
 * My profile 
 * settings
